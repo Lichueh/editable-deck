@@ -53,10 +53,6 @@ Then in your editor, change:
 | `⌘S` / `Ctrl+S` | Download HTML (in edit mode) |
 | `[` / `]` / `\` | Toggle sidebar |
 
-## Visual references
-
-- esther-website-1 `A-infinite-canvas-v2.html` — dashed cards + dotted grid + canvas connectors
-- cna-medialab-presentation `presentation_v2.html` — pagination interaction skeleton
 
 ## License
 
